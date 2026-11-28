@@ -16,7 +16,10 @@
           fetch="https://github.com/oplus-kona" />
 
   <!-- OnePlus 8T (kebab) Mainline Device, Firmware, RIL, and Kernel (Neoteric OS cnb) -->
-  <project path="device/oneplus/kebab_mainline" name="android_device_oneplus_kebab_mainline" groups="mainline,kebab" remote="MainlineKona" revision="neoteric-cnb" />
+  <project path="device/oneplus/kebab_mainline" name="android_device_oneplus_kebab_mainline" groups="mainline,kebab" remote="MainlineKona" revision="neoteric-cnb">
+    <linkfile src="configs/sm8850_os_pickup.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
+    <linkfile src="configs/sm8850_os_pickup.mk" dest="hardware/qcom-caf/sm8850/Android.mk" />
+  </project>
   <project path="device/oneplus/kebab_mainline-firmware" name="android_device_oneplus_kebab_mainline-firmware" groups="mainline,kebab" remote="MainlineKona" revision="main" />
   <project path="hardware/mainline/kona-ril" name="android_hardware_mainline_kona-ril" groups="mainline,kebab" remote="MainlineKona" revision="empty" />
   <project path="hardware/oplus" name="android_hardware_oplus" groups="mainline,kebab" remote="OplusKona" revision="aosp-17" />
