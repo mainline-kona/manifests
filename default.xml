@@ -37,6 +37,9 @@
   <project path="external/qcomtee" name="android_external_qcomtee" groups="mainline,kebab" remote="MainlineKona" revision="main" />
   <project path="external/mainline-hw-deps/libssc" name="android_external_libssc" groups="mainline,mainline_external" remote="MainlineKona" revision="main" />
 
+  <remove-project name="android_bootable_recovery" />
+  <project path="bootable/recovery" name="android_bootable_recovery" remote="MainlineKona" revision="neoteric-cnb" />
+
   <remove-project name="platform/hardware/qcom/bootctrl" />
   <project path="hardware/qcom-caf/bootctrl" name="android_hardware_qcom_bootctrl" groups="qcom,kaanapali-vendor" remote="MainlineKona" revision="lineage-24.0-caf" />
 
