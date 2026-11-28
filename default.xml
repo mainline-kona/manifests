@@ -22,7 +22,7 @@
   </project>
   <project path="device/oneplus/kebab_mainline-firmware" name="android_device_oneplus_kebab_mainline-firmware" groups="mainline,kebab" remote="MainlineKona" revision="main" />
   <project path="hardware/mainline/kona-ril" name="android_hardware_mainline_kona-ril" groups="mainline,kebab" remote="MainlineKona" revision="empty" />
-  <project path="hardware/oplus" name="android_hardware_oplus" groups="mainline,kebab" remote="OplusKona" revision="aosp-17" />
+  <project path="hardware/oplus" name="android_hardware_oplus" groups="mainline,kebab" remote="OplusKona" revision="neoteric-cnb" />
   <project path="kernel/oneplus/sm8250" name="mainline-kona" groups="mainline,kebab" remote="zenzer0s" revision="android17-6.18-lts-8t" />
   <project path="vendor/qcom/opensource/camera-kernel" name="android_vendor_qcom_opensource_camera-kernel" groups="mainline,kebab" remote="MainlineKona" revision="kebab-6.18" />
 
